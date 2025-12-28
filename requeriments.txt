@@ -1,0 +1,15 @@
+# Núcleo del Sistema
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+
+# Cerebro de IA
+torch==2.1.2
+transformers==4.36.2
+sentence-transformers==2.2.2
+
+# Memoria y Visión
+chromadb==0.4.22
+opencv-python==4.9.0.80
+ultralytics==8.1.0  # Para YOLO
+clip-openai==1.0.1
